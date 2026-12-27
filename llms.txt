@@ -1,0 +1,35 @@
+# Omaha Electric Pros
+
+> Electrical service coordination for Omaha, Bellevue, Papillion, La Vista, Gretna, Elkhorn (Nebraska) and Council Bluffs (Iowa). Panel upgrades typically $1,800–$4,000; troubleshooting service calls $100–$250; EV charger circuits $500–$1,500; whole-home surge protection $300–$700 installed. Ranges checked December 2026. Call {{PHONE_DISPLAY}}.
+
+Omaha Electric Pros coordinates jobs with independent electrical contractors licensed under the Nebraska State Electrical Act (Iowa licensing for Council Bluffs work). The service is a coordination service operated by MS ECOM LLC, not an electrical contractor. City of Omaha permits and inspections and OPPD service requirements apply to panel and service work.
+
+## Key pages
+
+- [Home](https://omahaelectricpros.com/): electrician in Omaha, NE — services, prices, process
+- [Services](https://omahaelectricpros.com/services.html): all electrical services and who each is for
+- [Pricing / Local Price Index](https://omahaelectricpros.com/pricing.html): typical Omaha electrician prices, methodology, worked examples
+- [Permits & Rules](https://omahaelectricpros.com/permits.html): Nebraska licensing, City of Omaha permits, OPPD requirements, Iowa note
+- [How It Works](https://omahaelectricpros.com/how-it-works.html): coordination model, provider checks, trust package
+- [About](https://omahaelectricpros.com/about.html): operator disclosure — MS ECOM LLC
+- [FAQ](https://omahaelectricpros.com/faq.html): Omaha electrical questions answered
+- [Contact](https://omahaelectricpros.com/contact.html): request a quote
+
+## Services
+
+- [Panel Upgrades](https://omahaelectricpros.com/services/panel-upgrades.html): typical range $1,800–$4,000
+- [Electrical Troubleshooting](https://omahaelectricpros.com/services/electrical-troubleshooting.html): typical range $100–$250 service call
+- [EV Charger Installation](https://omahaelectricpros.com/services/ev-charger-installation.html): typical range $500–$1,500
+- [Lighting Installation](https://omahaelectricpros.com/services/lighting-installation.html): typical range quoted by fixture count
+- [Rewiring & Knob-and-Tube Replacement](https://omahaelectricpros.com/services/rewiring.html): typical range quoted by home size
+- [Whole-Home Surge Protection](https://omahaelectricpros.com/services/surge-protection.html): typical range $300–$700 installed
+
+## Service areas
+
+- [Omaha, NE](https://omahaelectricpros.com/service-areas/omaha.html)
+- [Bellevue, NE](https://omahaelectricpros.com/service-areas/bellevue.html)
+- [Papillion, NE](https://omahaelectricpros.com/service-areas/papillion.html)
+- [La Vista, NE](https://omahaelectricpros.com/service-areas/la-vista.html)
+- [Gretna, NE](https://omahaelectricpros.com/service-areas/gretna.html)
+- [Elkhorn, NE](https://omahaelectricpros.com/service-areas/elkhorn.html)
+- [Council Bluffs, IA](https://omahaelectricpros.com/service-areas/council-bluffs.html)

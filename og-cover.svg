@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Omaha Electric Pros — electrician in Omaha, Nebraska">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0e2233"/><stop offset="1" stop-color="#14507e"/>
+  </linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M640 70 L470 360 L590 360 L545 560 L790 250 L655 250 Z" fill="#f5b301"/>
+  <text x="80" y="180" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="800" fill="#ffffff">Omaha <tspan fill="#f5b301">Electric Pros</tspan></text>
+  <text x="84" y="248" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#cfdde8">Electrician in Omaha, NE — Panels · EV Chargers · Troubleshooting</text>
+  <text x="84" y="566" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Panel Upgrades $1,800–$4,000 · Service Calls $100–$250</text>
+</svg>
