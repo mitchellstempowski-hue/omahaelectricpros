@@ -135,6 +135,7 @@
 <h2>Request a quote</h2>
 <p>Tell us the job and the address. We match it with one independent Nebraska-licensed provider serving your neighborhood, and that provider confirms the price in writing before any work starts.</p>
 <form class="q" action="https://formspree.io/f/mwlbazbz" method="post" id="qbell-form">
+<input type="hidden" name="_next" value="https://omahaelectricpros.com/thanks.html">
 <fieldset class="fstep" data-step="1"><legend>Step 1 of 2 — the job and how to reach you</legend>
 <div><label for="qbell-service">What do you need?<select id="qbell-service" name="service" required><option value="">Choose a service…</option><option value="Panel Upgrades">Panel Upgrades</option><option value="Electrical Troubleshooting">Electrical Troubleshooting</option><option value="EV Charger Installation">EV Charger Installation</option><option value="Lighting Installation">Lighting Installation</option><option value="Rewiring & Knob-and-Tube Replacement">Rewiring & Knob-and-Tube Replacement</option><option value="Whole-Home Surge Protection">Whole-Home Surge Protection</option><option value="Something else">Something else / not sure</option></select></label></div>
 <div><label for="qbell-zip">Property ZIP code<input id="qbell-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" required></label></div>
@@ -184,5 +185,29 @@ if(s2&&nx){s2.style.display='none';nx.addEventListener('click',function(){s2.sty
 <p class="disc">Omaha Electric Pros is an electrical service coordination service, not an electrical contractor. We do not employ electricians or perform electrical work. Jobs are fulfilled by independent electrical contractors licensed under the Nebraska State Electrical Act, and your final quote, contract and invoice come from the provider assigned to your job. Prices shown are typical Omaha-metro market ranges for guidance only, checked December 2026 — your confirmed price is the one quoted in writing before work begins. We never publish customer reviews or ratings we cannot verify.</p>
 </div></footer>
 <a class="sticky-call" href="tel:+15312009162">Call (531) 200-9162</a>
+<script>
+(function(){
+var forms=document.querySelectorAll('form[action*="formspree.io"]');
+forms.forEach(function(f){
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var btn=f.querySelector('[type="submit"]');
+  if(btn){btn.disabled=true;btn.textContent='Sending\u2026';}
+  var done=function(){
+    var s=document.createElement('div');
+    s.setAttribute('role','status');
+    s.style.cssText='margin-top:16px;padding:16px 18px;border:2px solid #2e7d32;border-radius:10px;background:#eef7f2;color:#1c2430';
+    s.innerHTML='<strong>Thanks \u2014 your request is in.</strong><br>You\u2019ll hear back <strong>within 24 hours</strong> \u2014 that\u2019s the standard we hold every request to, weekends included.';
+    f.style.display='none';
+    f.parentNode.insertBefore(s,f.nextSibling);
+    s.scrollIntoView({behavior:'smooth',block:'center'});
+  };
+  fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+   .then(function(r){ if(r.ok){done();} else { f.submit(); } })
+   .catch(function(){ f.submit(); });
+ });
+});
+})();
+</script>
 </body>
 </html>
