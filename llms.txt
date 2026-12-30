@@ -33,3 +33,7 @@ Omaha Electric Pros coordinates jobs with independent electrical contractors lic
 - [Gretna, NE](https://omahaelectricpros.com/service-areas/gretna.html)
 - [Elkhorn, NE](https://omahaelectricpros.com/service-areas/elkhorn.html)
 - [Council Bluffs, IA](https://omahaelectricpros.com/service-areas/council-bluffs.html)
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://omahaelectricpros.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
