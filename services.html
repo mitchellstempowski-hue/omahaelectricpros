@@ -148,7 +148,7 @@
 <header class="site"><div class="wrap hd">
 <a class="logo" href="index.html">Omaha <span>Electric Pros</span></a>
 <nav class="main"><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="permits.html">Permits &amp; Rules</a><a href="how-it-works.html">How It Works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
-<a class="btn hd-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<a class="hd-call" href="tel:+19182689648">Call or text (918) 268-9648</a>
 </div></header>
 
 <main><div class="wrap">
@@ -156,6 +156,47 @@
 
 <h1>What electrical services can you book through Omaha Electric Pros?</h1>
 <p>All six of them, and each one starts the same way: a written quote from one independent contractor licensed under the Nebraska State Electrical Act, before any work begins. Panel upgrades typically run $1,800–$4,000, troubleshooting service calls $100–$250, EV charger circuits $500–$1,500, and whole-home surge protection $300–$700 installed — typical Omaha-metro ranges, checked December 2026. Lighting and rewiring are quoted by scope because fixture counts and home size swing those prices more than any single number could capture honestly.</p>
+<section class="quote" id="quote"><div class="wrap" style="max-width:1080px">
+<h2>Request a quote</h2>
+<p>Tell us the job and the address. We match it with one independent Nebraska-licensed provider serving your neighborhood, and that provider confirms the price in writing before any work starts.</p>
+<form class="q" action="https://formspree.io/f/mwlbazbz" method="post" id="q2-form">
+<input type="hidden" name="_next" value="https://omahaelectricpros.com/thanks.html">
+<fieldset class="fstep" data-step="1"><legend>Step 1 of 2 — the job and how to reach you</legend>
+<div><label for="q2-service">What do you need?<select id="q2-service" name="service" required><option value="">Choose a service…</option><option value="Panel Upgrades">Panel Upgrades</option><option value="Electrical Troubleshooting">Electrical Troubleshooting</option><option value="EV Charger Installation">EV Charger Installation</option><option value="Lighting Installation">Lighting Installation</option><option value="Rewiring & Knob-and-Tube Replacement">Rewiring & Knob-and-Tube Replacement</option><option value="Whole-Home Surge Protection">Whole-Home Surge Protection</option><option value="Something else">Something else / not sure</option></select></label></div>
+<div><label for="q2-zip">Property ZIP code<input id="q2-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" required></label></div>
+<div><label for="q2-phone">Mobile phone<input id="q2-phone" name="phone" type="tel" autocomplete="tel" required></label></div>
+<div class="full"><button class="btn alt step-next" type="button">Continue to details</button>
+<small style="display:block;margin-top:8px">Step 2 asks for your name, service address, home age and job details. Without JavaScript, both steps simply show on this page and one submit sends everything.</small></div>
+</fieldset>
+<fieldset class="fstep" data-step="2"><legend>Step 2 of 2 — details for an accurate quote</legend>
+<div><label for="q2-name">Full name<input id="q2-name" name="name" type="text" autocomplete="name"></label></div>
+<div><label for="q2-addr">Service address<input id="q2-addr" name="service_address" type="text" autocomplete="street-address"></label></div>
+<div><label for="q2-age">Home age / year built<input id="q2-age" name="home_age" type="text" placeholder="e.g. 1958, or 'new build'"></label></div>
+<div><label for="q2-email">Email (optional)<input id="q2-email" name="email" type="email" autocomplete="email"></label></div>
+<div class="full"><label for="q2-desc">Tell us what is happening<textarea id="q2-desc" name="project_description" rows="3" placeholder="Panel brand and size, dead outlets, charger model, rooms involved…"></textarea></label></div>
+<div class="full"><button class="btn" type="submit">Request My Quote</button>
+<small style="display:block;margin-top:10px">By submitting, you agree to be contacted about your request by Omaha Electric Pros and the one independent local electrical provider assigned to your job, by phone, text and email, including by automated means, at the number provided. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out of texts.</small></div>
+</fieldset>
+<input type="hidden" name="landing_page" value=""><input type="hidden" name="page_url" value="">
+<input type="hidden" name="referrer" value=""><input type="hidden" name="utm_source" value="">
+<input type="hidden" name="utm_medium" value=""><input type="hidden" name="utm_campaign" value="">
+<input type="hidden" name="utm_term" value=""><input type="hidden" name="session_id" value="">
+</form>
+<script>
+(function(){var f=document.getElementById('q-form');if(!f)return;
+var q=new URLSearchParams(location.search);
+function set(n,v){var e=f.querySelector('[name="'+n+'"]');if(e)e.value=v||'';}
+set('landing_page',sessionStorage.getItem('oe_landing')||location.pathname);
+set('page_url',location.href);set('referrer',document.referrer);
+['utm_source','utm_medium','utm_campaign','utm_term'].forEach(function(k){set(k,q.get(k));});
+var sid=sessionStorage.getItem('oe_sid');if(!sid){sid='oe-'+Date.now().toString(36);sessionStorage.setItem('oe_sid',sid);sessionStorage.setItem('oe_landing',location.pathname);}
+set('session_id',sid);
+var s2=f.querySelector('[data-step="2"]'),nx=f.querySelector('.step-next');
+if(s2&&nx){s2.style.display='none';nx.addEventListener('click',function(){s2.style.display='';nx.closest('.fstep').querySelectorAll('input,select').forEach(function(e){});s2.scrollIntoView({behavior:'smooth',block:'start'});});}
+})();
+</script>
+<p class="small">Prefer to talk? Call or text <a href="tel:+19182689648"><b>(918) 268-9648</b></a>.</p>
+</div></section>
 <div class="cards"><div class="card"><h3><a href="services/panel-upgrades.html">Panel Upgrades</a></h3><p>Typical range: <b>$1,800–$4,000</b></p></div><div class="card"><h3><a href="services/electrical-troubleshooting.html">Electrical Troubleshooting</a></h3><p>Typical range: <b>$100–$250 service call</b></p></div><div class="card"><h3><a href="services/ev-charger-installation.html">EV Charger Installation</a></h3><p>Typical range: <b>$500–$1,500</b></p></div><div class="card"><h3><a href="services/lighting-installation.html">Lighting Installation</a></h3><p>Typical range: <b>quoted by fixture count</b></p></div><div class="card"><h3><a href="services/rewiring.html">Rewiring & Knob-and-Tube Replacement</a></h3><p>Typical range: <b>quoted by home size</b></p></div><div class="card"><h3><a href="services/surge-protection.html">Whole-Home Surge Protection</a></h3><p>Typical range: <b>$300–$700 installed</b></p></div></div>
 <h2>Which service do you actually need?</h2>
 <p>Start with the symptom, not the product. Breakers tripping, lights flickering, or a dead circuit is a <a href="services/electrical-troubleshooting.html">troubleshooting</a> visit — diagnosis first, repair second. Running out of panel slots, planning an EV charger, a hot tub or an addition points to a <a href="services/panel-upgrades.html">panel upgrade</a>. Buying an EV points to a <a href="services/ev-charger-installation.html">charger circuit</a> — but only after someone confirms the panel can carry it. Electronics lost to a storm surge points to <a href="services/surge-protection.html">whole-home surge protection</a>. Two-prong outlets, knob-and-tube, or an insurer asking questions points to <a href="services/rewiring.html">rewiring</a>. And a kitchen or basement remodel usually starts with <a href="services/lighting-installation.html">lighting</a>.</p>
@@ -163,13 +204,13 @@
 <p class="small">Ranges checked December 2026. Full methodology and worked examples are on the <a href="pricing.html">pricing page</a>. Permit and OPPD rules that apply to each service are on the <a href="permits.html">permits page</a>.</p>
 <h2>Where are these services available?</h2>
 <p>Across the metro: <a href="service-areas/omaha.html">Omaha</a>, <a href="service-areas/bellevue.html">Bellevue</a>, <a href="service-areas/papillion.html">Papillion</a>, <a href="service-areas/la-vista.html">La Vista</a>, <a href="service-areas/gretna.html">Gretna</a> and <a href="service-areas/elkhorn.html">Elkhorn</a> in Nebraska, plus <a href="service-areas/council-bluffs.html">Council Bluffs</a> in Iowa, where Iowa licensing applies and is confirmed before scheduling.</p>
-<section class="cta-band"><div class="wrap"><p><b>Dead outlet, tripping breaker, or a panel older than the house's furnace?</b> Call now and describe what you are seeing — triage on the phone is free.</p><a class="btn" href="tel:+19182689648">Call (918) 268-9648</a></div></section>
+<section class="cta-band"><div class="wrap"><p><b>Want a price right now?</b> Get a free, exact quote online — we respond within 24 hours.</p><a class="btn" href="#quote">Get My Free Quote</a> <span class="cta-alt">Prefer to talk? Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span></div></section>
 <section class="guide-promo" style="background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0"><div class="wrap">
 <h2 style="margin-top:0">Free guide: The Home Electrical Guide: Panels, EV Chargers, and Power That Keeps Up</h2>
 <p style="max-width:44em">Before you book, read the free guide Omaha Electric Pros gives every customer — fair price ranges, the right questions to ask, and the traps that make jobs expensive. Enter your email on the guide page and the PDF is yours.</p>
 <p><a class="btn alt" href="guide.html">Get the Free Guide</a> &nbsp; <span class="small">5 pages · PDF · Free · No spam</span></p>
 </div></section>
-<section class="quote" id="quote"><div class="wrap" style="max-width:1080px">
+<section class="quote" id="quote-end"><div class="wrap" style="max-width:1080px">
 <h2>Request a quote</h2>
 <p>Tell us the job and the address. We match it with one independent Nebraska-licensed provider serving your neighborhood, and that provider confirms the price in writing before any work starts.</p>
 <form class="q" action="https://formspree.io/f/mwlbazbz" method="post" id="q-form">
@@ -208,7 +249,7 @@ var s2=f.querySelector('[data-step="2"]'),nx=f.querySelector('.step-next');
 if(s2&&nx){s2.style.display='none';nx.addEventListener('click',function(){s2.style.display='';nx.closest('.fstep').querySelectorAll('input,select').forEach(function(e){});s2.scrollIntoView({behavior:'smooth',block:'start'});});}
 })();
 </script>
-<p class="small">Prefer to talk? Call <a href="tel:+19182689648"><b>(918) 268-9648</b></a>.</p>
+<p class="small">Prefer to talk? Call or text <a href="tel:+19182689648"><b>(918) 268-9648</b></a>.</p>
 </div></section>
 </div></main>
 <footer class="site"><div class="wrap">
@@ -222,7 +263,7 @@ if(s2&&nx){s2.style.display='none';nx.addEventListener('click',function(){s2.sty
 <p class="legal"><a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> · <a href="refunds.html">Refunds &amp; Cancellation</a> · <a href="about.html">About</a> · Operated by MS ECOM LLC, Troy, Michigan.</p>
 <p class="disc">Omaha Electric Pros is an electrical service coordination service, not an electrical contractor. We do not employ electricians or perform electrical work. Jobs are fulfilled by independent electrical contractors licensed under the Nebraska State Electrical Act, and your final quote, contract and invoice come from the provider assigned to your job. Prices shown are typical Omaha-metro market ranges for guidance only, checked December 2026 — your confirmed price is the one quoted in writing before work begins. We never publish customer reviews or ratings we cannot verify.</p>
 </div></footer>
-<a class="sticky-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<div class="sticky-quote" role="region" aria-label="Get a quote"><p class="sq-text">Get a free, exact quote — response within 24 hours</p><a class="btn sq-btn" href="#quote">Get My Free Quote</a><span class="sq-call">Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span><button type="button" class="sq-x" aria-label="Dismiss">&times;</button></div>
 <script>
 (function(){
 var forms=document.querySelectorAll('form[action*="formspree.io"]');
@@ -246,6 +287,9 @@ forms.forEach(function(f){
  });
 });
 })();
+</script>
+<script>
+(function(){var b=document.querySelector('.sticky-quote');if(!b)return;try{if(sessionStorage.getItem('sqDismissed')==='1'){b.style.display='none';document.body.classList.add('sq-off');}}catch(e){}var x=b.querySelector('.sq-x');if(x){x.addEventListener('click',function(){b.style.display='none';document.body.classList.add('sq-off');try{sessionStorage.setItem('sqDismissed','1');}catch(e){}});}})();
 </script>
 </body>
 </html>

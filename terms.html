@@ -108,7 +108,7 @@
 <header class="site"><div class="wrap hd">
 <a class="logo" href="index.html">Omaha <span>Electric Pros</span></a>
 <nav class="main"><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="permits.html">Permits &amp; Rules</a><a href="how-it-works.html">How It Works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
-<a class="btn hd-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<a class="hd-call" href="tel:+19182689648">Call or text (918) 268-9648</a>
 </div></header>
 
 <main class="legal-doc"><div class="wrap">
@@ -126,6 +126,9 @@
 <p class="legal"><a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> · <a href="refunds.html">Refunds &amp; Cancellation</a> · <a href="about.html">About</a> · Operated by MS ECOM LLC, Troy, Michigan.</p>
 <p class="disc">Omaha Electric Pros is an electrical service coordination service, not an electrical contractor. We do not employ electricians or perform electrical work. Jobs are fulfilled by independent electrical contractors licensed under the Nebraska State Electrical Act, and your final quote, contract and invoice come from the provider assigned to your job. Prices shown are typical Omaha-metro market ranges for guidance only, checked December 2026 — your confirmed price is the one quoted in writing before work begins. We never publish customer reviews or ratings we cannot verify.</p>
 </div></footer>
-<a class="sticky-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<div class="sticky-quote" role="region" aria-label="Get a quote"><p class="sq-text">Get a free, exact quote — response within 24 hours</p><a class="btn sq-btn" href="contact.html">Get My Free Quote</a><span class="sq-call">Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span><button type="button" class="sq-x" aria-label="Dismiss">&times;</button></div>
+<script>
+(function(){var b=document.querySelector('.sticky-quote');if(!b)return;try{if(sessionStorage.getItem('sqDismissed')==='1'){b.style.display='none';document.body.classList.add('sq-off');}}catch(e){}var x=b.querySelector('.sq-x');if(x){x.addEventListener('click',function(){b.style.display='none';document.body.classList.add('sq-off');try{sessionStorage.setItem('sqDismissed','1');}catch(e){}});}})();
+</script>
 </body>
 </html>
